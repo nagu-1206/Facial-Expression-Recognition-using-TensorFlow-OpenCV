@@ -1,0 +1,5 @@
+emotion_env/
+dataset/
+*.h5
+*.csv
+__pycache__/
